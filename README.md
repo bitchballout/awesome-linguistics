@@ -35,6 +35,7 @@ A curated list of anything remotely related to linguistics, sorted in alphabetic
 * [textblob-de](https://github.com/markuskiller/textblob-de) - Nice alternative for spacy (see above).
 * [tyo](https://github.com/mongsvo/tyo) - A utility for finding Typo-Bridges.
 * [UralicNLP](https://github.com/mikahama/uralicNLP) - An open source Python library for processing morphologically rich and, for the most part, endangered Uralic languages. It can do morphological analysis, generation, lemmatization, disambiguation and lexical lookup for a great many Uralic languages.
+* [yoio](https://github.com/bitchballout/yoio-bot) - A Brazilian open source chatbot application using classical linguistics methods: POS tagging, stemming, Markov chains and grammar based generation in Portuguese, including slang. No AI and no language model.
 
 ### Algorithms
 * [Stemming algorithms for various European languages](http://snowball.tartarus.org/texts/stemmersoverview.html) - Various stemming algorithms from snowball.
